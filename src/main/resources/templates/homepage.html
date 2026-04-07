@@ -1,0 +1,31 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <link th:href="@{/css/bootstrap.min.css}" rel="stylesheet" />
+    <title>Homepage</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+
+<body>
+    <form th:action="@{/logout}" method="post">
+        <input type="submit" value="Sign Out" />
+    </form>
+    <div class="jumbotron text-center">
+        <h1>Mitä kivaa suunnitelmissa?</h1>
+    </div>
+
+    <a href="/donecrafts"><button type="button" class="btn btn-outline-success btn-block w-50 mx-auto">Valmiit
+            käsityöt</button></a>
+    <a href="/plannedcrafts"><button type="button"
+            class="btn btn-outline-success btn-block w-50 mx-auto">Käsityösuunnitelmat</button></a>
+
+    <button type="button" class="btn btn-outline-success btn-block w-50 mx-auto">Tässä olisi linkki elettyihin
+        ilotteluihin (ei toimi vielä)</button></a>
+    <button type="button" class="btn btn-outline-success btn-block w-50 mx-auto">Ja tässä linkki suunniteltuihin
+        ilotteluihin (ei toimi vielä)</button></a>
+
+
+</body>
+
+</html>

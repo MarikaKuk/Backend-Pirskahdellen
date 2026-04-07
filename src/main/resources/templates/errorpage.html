@@ -1,0 +1,20 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <link th:href="@{/css/bootstrap.min.css}" rel="stylesheet" />
+    <title>ErrorPage</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+
+<body>
+    <form th:action="@{/logout}" method="post">
+        <input type="submit" value="Sign Out" />
+    </form>
+    <h1>Oho, nyt ei onnistunut!</h1>
+    <p>Yritit poistaa tai muokata vientiä, jota ei löydy järjestelmästä.</p>
+    <p>Mutta ei hätää, pääset palaamaan pääsivulle <a href="/home">tästä</a></p>
+
+</body>
+
+</html>
